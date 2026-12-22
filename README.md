@@ -47,5 +47,17 @@ EEE Student
 
 Status
 
-Completed / In Progress (update according to actual project status).
+Completed
+
+link 🚀 Run Project on Kaggle
+
+""Open in Kaggle" (https://kaggle.com/static/images/open-in-kaggle.svg)" (https://www.kaggle.com/code/catzzx/renewable-power-generation)
+
+Project: Solar Power Generation Prediction
+
+Algorithm: Random Forest Regression
+
+Platform: Kaggle Notebook
+
+Language: Python
 
